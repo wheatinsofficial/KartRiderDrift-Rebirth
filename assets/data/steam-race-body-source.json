@@ -1,0 +1,364 @@
+{
+ "_type": "steam-race-body-source",
+ "source": "跑跑漂移启动器 LocalQa.Host local-menu.json (Steam 55 字段基准与逐档增量)",
+ "baseline": {
+  "Mass": 1000,
+  "forwardAccelForce": 286.44,
+  "driftEscapeForce": 0,
+  "backwardAccelForce": 0,
+  "gripBrake": 0,
+  "slipBrake": 0,
+  "useTransformBooster": false,
+  "transAccelFactor": 2.021,
+  "boostAccelFactor": 2.021,
+  "normalBoosterTime": 0,
+  "teamBoosterTime": 0,
+  "animalBoosterTime": 2000,
+  "startBoosterTime": 1000,
+  "startBoosterTimeItem": 1000,
+  "startBoosterTimeSpeed": 1000,
+  "startForwardAccelFactor": 1,
+  "startForwardAccelFactorItem": 1,
+  "startForwardAccelFactorSpeed": 1,
+  "maxSteerDeg": 0,
+  "steerConstraint": 0,
+  "frontGripFactor": 0,
+  "rearGripFactor": 0,
+  "driftTrigFactor": 0,
+  "driftTrigTime": 0,
+  "driftSlipFactor": 0,
+  "cornerDrawFactor": 0,
+  "driftLeanFactor": 0,
+  "steerLeanFactor": 0,
+  "forceSlipEscapeFactor": 1.1,
+  "driftMaxGauge": 100,
+  "driftGaugePreservePercent": 0,
+  "airFriction": 0,
+  "dragFactor": 0,
+  "antiCollideBalance": 1,
+  "draftMulAccelFactor": 1,
+  "draftTick": 0,
+  "driftBoostMulAccelFactor": 1,
+  "driftBoostTick": 500,
+  "chargeBoostBySpeed": 0,
+  "bUseExtendedAfterBooster": false,
+  "boostAccelFactorOnlyItem": 1.5,
+  "evadeForce": 11,
+  "bMotorCycleType": false,
+  "bAutoLongSlideDrift": false,
+  "speedSlotCapacity": 2,
+  "itemSlotCapacity": 2,
+  "specialSlotCapacity": 1,
+  "autoChargeLowSpeed": 999999,
+  "bTransformAutoCharge": true,
+  "descEngineGrade": 0,
+  "descBalance": 0,
+  "descStability": 0,
+  "descEnchantCap": 0,
+  "descCornering": 0,
+  "TransformTime": 0
+ },
+ "gearDeltas": {
+  "TransAccelFactor": [
+   {
+    "transAccelFactor": 0.012
+   },
+   {
+    "transAccelFactor": 0.012
+   },
+   {
+    "transAccelFactor": 0.012
+   },
+   {
+    "transAccelFactor": 0.012
+   },
+   {
+    "transAccelFactor": 0.012
+   },
+   {
+    "transAccelFactor": 0.012
+   },
+   {
+    "transAccelFactor": 0.012
+   },
+   {
+    "transAccelFactor": 0.012
+   },
+   {
+    "transAccelFactor": 0.012
+   },
+   {
+    "transAccelFactor": 0.012
+   }
+  ],
+  "DriftEscapeForce": [
+   {
+    "driftEscapeForce": 40
+   },
+   {
+    "driftEscapeForce": 40
+   },
+   {
+    "driftEscapeForce": 40
+   },
+   {
+    "driftEscapeForce": 40
+   },
+   {
+    "driftEscapeForce": 40
+   },
+   {
+    "driftEscapeForce": 40
+   },
+   {
+    "driftEscapeForce": 40
+   },
+   {
+    "driftEscapeForce": 40
+   },
+   {
+    "driftEscapeForce": 40
+   },
+   {
+    "driftEscapeForce": 40
+   }
+  ],
+  "BoosterTime": [
+   {
+    "normalBoosterTime": 100,
+    "teamBoosterTime": 50
+   },
+   {
+    "normalBoosterTime": 100,
+    "teamBoosterTime": 50
+   },
+   {
+    "normalBoosterTime": 100,
+    "teamBoosterTime": 50
+   },
+   {
+    "normalBoosterTime": 100,
+    "teamBoosterTime": 50
+   },
+   {
+    "normalBoosterTime": 100,
+    "teamBoosterTime": 50
+   },
+   {
+    "normalBoosterTime": 100,
+    "teamBoosterTime": 50
+   },
+   {
+    "normalBoosterTime": 100,
+    "teamBoosterTime": 50
+   },
+   {
+    "normalBoosterTime": 100,
+    "teamBoosterTime": 50
+   },
+   {
+    "normalBoosterTime": 100,
+    "teamBoosterTime": 50
+   },
+   {
+    "normalBoosterTime": 100,
+    "teamBoosterTime": 50
+   }
+  ],
+  "DriftMaxGauge": [
+   {
+    "driftMaxGauge": -40
+   },
+   {
+    "driftMaxGauge": -40
+   },
+   {
+    "driftMaxGauge": -40
+   },
+   {
+    "driftMaxGauge": -40
+   },
+   {
+    "driftMaxGauge": -40
+   },
+   {
+    "driftMaxGauge": -40
+   },
+   {
+    "driftMaxGauge": -40
+   },
+   {
+    "driftMaxGauge": -40
+   },
+   {
+    "driftMaxGauge": -40
+   },
+   {
+    "driftMaxGauge": -40
+   }
+  ],
+  "ForceSlipEscapeFactor": [
+   {
+    "forceSlipEscapeFactor": -0.01
+   },
+   {
+    "forceSlipEscapeFactor": -0.01
+   },
+   {
+    "forceSlipEscapeFactor": -0.01
+   },
+   {
+    "forceSlipEscapeFactor": -0.01
+   },
+   {
+    "forceSlipEscapeFactor": -0.01
+   },
+   {
+    "forceSlipEscapeFactor": -0.01
+   },
+   {
+    "forceSlipEscapeFactor": -0.01
+   },
+   {
+    "forceSlipEscapeFactor": -0.01
+   },
+   {
+    "forceSlipEscapeFactor": -0.01
+   },
+   {
+    "forceSlipEscapeFactor": -0.01
+   }
+  ],
+  "DriftGaugePreservePercent": [
+   {
+    "driftGaugePreservePercent": 0.1
+   },
+   {
+    "driftGaugePreservePercent": 0.1
+   },
+   {
+    "driftGaugePreservePercent": 0.1
+   },
+   {
+    "driftGaugePreservePercent": 0.1
+   },
+   {
+    "driftGaugePreservePercent": 0.1
+   },
+   {
+    "driftGaugePreservePercent": 0.1
+   },
+   {
+    "driftGaugePreservePercent": 0.1
+   },
+   {
+    "driftGaugePreservePercent": 0.1
+   },
+   {
+    "driftGaugePreservePercent": 0.1
+   },
+   {
+    "driftGaugePreservePercent": 0.1
+   }
+  ],
+  "BoosterAccel": [
+   {
+    "startForwardAccelFactorItem": 0.02,
+    "startForwardAccelFactorSpeed": 0.02,
+    "startBoosterTimeItem": 50,
+    "startBoosterTimeSpeed": 50
+   },
+   {
+    "startForwardAccelFactorItem": 0.02,
+    "startForwardAccelFactorSpeed": 0.02,
+    "startBoosterTimeItem": 50,
+    "startBoosterTimeSpeed": 50
+   },
+   {
+    "startForwardAccelFactorItem": 0.02,
+    "startForwardAccelFactorSpeed": 0.02,
+    "startBoosterTimeItem": 50,
+    "startBoosterTimeSpeed": 50
+   },
+   {
+    "startForwardAccelFactorItem": 0.02,
+    "startForwardAccelFactorSpeed": 0.02,
+    "startBoosterTimeItem": 50,
+    "startBoosterTimeSpeed": 50
+   },
+   {
+    "startForwardAccelFactorItem": 0.02,
+    "startForwardAccelFactorSpeed": 0.02,
+    "startBoosterTimeItem": 50,
+    "startBoosterTimeSpeed": 50
+   },
+   {
+    "startForwardAccelFactorItem": 0.02,
+    "startForwardAccelFactorSpeed": 0.02,
+    "startBoosterTimeItem": 50,
+    "startBoosterTimeSpeed": 50
+   },
+   {
+    "startForwardAccelFactorItem": 0.02,
+    "startForwardAccelFactorSpeed": 0.02,
+    "startBoosterTimeItem": 50,
+    "startBoosterTimeSpeed": 50
+   },
+   {
+    "startForwardAccelFactorItem": 0.02,
+    "startForwardAccelFactorSpeed": 0.02,
+    "startBoosterTimeItem": 50,
+    "startBoosterTimeSpeed": 50
+   },
+   {
+    "startForwardAccelFactorItem": 0.02,
+    "startForwardAccelFactorSpeed": 0.02,
+    "startBoosterTimeItem": 50,
+    "startBoosterTimeSpeed": 50
+   },
+   {
+    "startForwardAccelFactorItem": 0.02,
+    "startForwardAccelFactorSpeed": 0.02,
+    "startBoosterTimeItem": 50,
+    "startBoosterTimeSpeed": 50
+   }
+  ],
+  "DraftMulAccelFactor": [
+   {
+    "draftMulAccelFactor": 0.01
+   },
+   {
+    "draftMulAccelFactor": 0.01
+   },
+   {
+    "draftMulAccelFactor": 0.01
+   },
+   {
+    "draftMulAccelFactor": 0.01
+   },
+   {
+    "draftMulAccelFactor": 0.01
+   },
+   {
+    "draftMulAccelFactor": 0.01
+   },
+   {
+    "draftMulAccelFactor": 0.01
+   },
+   {
+    "draftMulAccelFactor": 0.01
+   },
+   {
+    "draftMulAccelFactor": 0.01
+   },
+   {
+    "draftMulAccelFactor": 0.01
+   }
+  ],
+  "AutoLongSlideDrift": [
+   {
+    "bAutoLongSlideDrift": true
+   }
+  ]
+ }
+}

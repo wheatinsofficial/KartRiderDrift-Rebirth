@@ -1,0 +1,2007 @@
+{
+ "source": "KartDrift pak: KtLevelSetDef / KtClientLevelUpRewardSetDef / KtStockCommonDef",
+ "formula": "accumExp(L) = round(12.5 * L * (L-1))",
+ "maxLevel": 500,
+ "levels": [
+  {
+   "level": 1,
+   "accumExp": 0
+  },
+  {
+   "level": 2,
+   "accumExp": 25
+  },
+  {
+   "level": 3,
+   "accumExp": 75
+  },
+  {
+   "level": 4,
+   "accumExp": 150
+  },
+  {
+   "level": 5,
+   "accumExp": 250
+  },
+  {
+   "level": 6,
+   "accumExp": 375
+  },
+  {
+   "level": 7,
+   "accumExp": 525
+  },
+  {
+   "level": 8,
+   "accumExp": 700
+  },
+  {
+   "level": 9,
+   "accumExp": 900
+  },
+  {
+   "level": 10,
+   "accumExp": 1125
+  },
+  {
+   "level": 11,
+   "accumExp": 1375
+  },
+  {
+   "level": 12,
+   "accumExp": 1650
+  },
+  {
+   "level": 13,
+   "accumExp": 1950
+  },
+  {
+   "level": 14,
+   "accumExp": 2275
+  },
+  {
+   "level": 15,
+   "accumExp": 2625
+  },
+  {
+   "level": 16,
+   "accumExp": 3000
+  },
+  {
+   "level": 17,
+   "accumExp": 3400
+  },
+  {
+   "level": 18,
+   "accumExp": 3825
+  },
+  {
+   "level": 19,
+   "accumExp": 4275
+  },
+  {
+   "level": 20,
+   "accumExp": 4750
+  },
+  {
+   "level": 21,
+   "accumExp": 5250
+  },
+  {
+   "level": 22,
+   "accumExp": 5775
+  },
+  {
+   "level": 23,
+   "accumExp": 6325
+  },
+  {
+   "level": 24,
+   "accumExp": 6900
+  },
+  {
+   "level": 25,
+   "accumExp": 7500
+  },
+  {
+   "level": 26,
+   "accumExp": 8125
+  },
+  {
+   "level": 27,
+   "accumExp": 8775
+  },
+  {
+   "level": 28,
+   "accumExp": 9450
+  },
+  {
+   "level": 29,
+   "accumExp": 10150
+  },
+  {
+   "level": 30,
+   "accumExp": 10875
+  },
+  {
+   "level": 31,
+   "accumExp": 11625
+  },
+  {
+   "level": 32,
+   "accumExp": 12400
+  },
+  {
+   "level": 33,
+   "accumExp": 13200
+  },
+  {
+   "level": 34,
+   "accumExp": 14025
+  },
+  {
+   "level": 35,
+   "accumExp": 14875
+  },
+  {
+   "level": 36,
+   "accumExp": 15750
+  },
+  {
+   "level": 37,
+   "accumExp": 16650
+  },
+  {
+   "level": 38,
+   "accumExp": 17575
+  },
+  {
+   "level": 39,
+   "accumExp": 18525
+  },
+  {
+   "level": 40,
+   "accumExp": 19500
+  },
+  {
+   "level": 41,
+   "accumExp": 20500
+  },
+  {
+   "level": 42,
+   "accumExp": 21525
+  },
+  {
+   "level": 43,
+   "accumExp": 22575
+  },
+  {
+   "level": 44,
+   "accumExp": 23650
+  },
+  {
+   "level": 45,
+   "accumExp": 24750
+  },
+  {
+   "level": 46,
+   "accumExp": 25875
+  },
+  {
+   "level": 47,
+   "accumExp": 27025
+  },
+  {
+   "level": 48,
+   "accumExp": 28200
+  },
+  {
+   "level": 49,
+   "accumExp": 29400
+  },
+  {
+   "level": 50,
+   "accumExp": 30625
+  },
+  {
+   "level": 51,
+   "accumExp": 31875
+  },
+  {
+   "level": 52,
+   "accumExp": 33150
+  },
+  {
+   "level": 53,
+   "accumExp": 34450
+  },
+  {
+   "level": 54,
+   "accumExp": 35775
+  },
+  {
+   "level": 55,
+   "accumExp": 37125
+  },
+  {
+   "level": 56,
+   "accumExp": 38500
+  },
+  {
+   "level": 57,
+   "accumExp": 39900
+  },
+  {
+   "level": 58,
+   "accumExp": 41325
+  },
+  {
+   "level": 59,
+   "accumExp": 42775
+  },
+  {
+   "level": 60,
+   "accumExp": 44250
+  },
+  {
+   "level": 61,
+   "accumExp": 45750
+  },
+  {
+   "level": 62,
+   "accumExp": 47275
+  },
+  {
+   "level": 63,
+   "accumExp": 48825
+  },
+  {
+   "level": 64,
+   "accumExp": 50400
+  },
+  {
+   "level": 65,
+   "accumExp": 52000
+  },
+  {
+   "level": 66,
+   "accumExp": 53625
+  },
+  {
+   "level": 67,
+   "accumExp": 55275
+  },
+  {
+   "level": 68,
+   "accumExp": 56950
+  },
+  {
+   "level": 69,
+   "accumExp": 58650
+  },
+  {
+   "level": 70,
+   "accumExp": 60375
+  },
+  {
+   "level": 71,
+   "accumExp": 62125
+  },
+  {
+   "level": 72,
+   "accumExp": 63900
+  },
+  {
+   "level": 73,
+   "accumExp": 65700
+  },
+  {
+   "level": 74,
+   "accumExp": 67525
+  },
+  {
+   "level": 75,
+   "accumExp": 69375
+  },
+  {
+   "level": 76,
+   "accumExp": 71250
+  },
+  {
+   "level": 77,
+   "accumExp": 73150
+  },
+  {
+   "level": 78,
+   "accumExp": 75075
+  },
+  {
+   "level": 79,
+   "accumExp": 77025
+  },
+  {
+   "level": 80,
+   "accumExp": 79000
+  },
+  {
+   "level": 81,
+   "accumExp": 81000
+  },
+  {
+   "level": 82,
+   "accumExp": 83025
+  },
+  {
+   "level": 83,
+   "accumExp": 85075
+  },
+  {
+   "level": 84,
+   "accumExp": 87150
+  },
+  {
+   "level": 85,
+   "accumExp": 89250
+  },
+  {
+   "level": 86,
+   "accumExp": 91375
+  },
+  {
+   "level": 87,
+   "accumExp": 93525
+  },
+  {
+   "level": 88,
+   "accumExp": 95700
+  },
+  {
+   "level": 89,
+   "accumExp": 97900
+  },
+  {
+   "level": 90,
+   "accumExp": 100125
+  },
+  {
+   "level": 91,
+   "accumExp": 102375
+  },
+  {
+   "level": 92,
+   "accumExp": 104650
+  },
+  {
+   "level": 93,
+   "accumExp": 106950
+  },
+  {
+   "level": 94,
+   "accumExp": 109275
+  },
+  {
+   "level": 95,
+   "accumExp": 111625
+  },
+  {
+   "level": 96,
+   "accumExp": 114000
+  },
+  {
+   "level": 97,
+   "accumExp": 116400
+  },
+  {
+   "level": 98,
+   "accumExp": 118825
+  },
+  {
+   "level": 99,
+   "accumExp": 121275
+  },
+  {
+   "level": 100,
+   "accumExp": 123750
+  },
+  {
+   "level": 101,
+   "accumExp": 126250
+  },
+  {
+   "level": 102,
+   "accumExp": 128775
+  },
+  {
+   "level": 103,
+   "accumExp": 131325
+  },
+  {
+   "level": 104,
+   "accumExp": 133900
+  },
+  {
+   "level": 105,
+   "accumExp": 136500
+  },
+  {
+   "level": 106,
+   "accumExp": 139125
+  },
+  {
+   "level": 107,
+   "accumExp": 141775
+  },
+  {
+   "level": 108,
+   "accumExp": 144450
+  },
+  {
+   "level": 109,
+   "accumExp": 147150
+  },
+  {
+   "level": 110,
+   "accumExp": 149875
+  },
+  {
+   "level": 111,
+   "accumExp": 152625
+  },
+  {
+   "level": 112,
+   "accumExp": 155400
+  },
+  {
+   "level": 113,
+   "accumExp": 158200
+  },
+  {
+   "level": 114,
+   "accumExp": 161025
+  },
+  {
+   "level": 115,
+   "accumExp": 163875
+  },
+  {
+   "level": 116,
+   "accumExp": 166750
+  },
+  {
+   "level": 117,
+   "accumExp": 169650
+  },
+  {
+   "level": 118,
+   "accumExp": 172575
+  },
+  {
+   "level": 119,
+   "accumExp": 175525
+  },
+  {
+   "level": 120,
+   "accumExp": 178500
+  },
+  {
+   "level": 121,
+   "accumExp": 181500
+  },
+  {
+   "level": 122,
+   "accumExp": 184525
+  },
+  {
+   "level": 123,
+   "accumExp": 187575
+  },
+  {
+   "level": 124,
+   "accumExp": 190650
+  },
+  {
+   "level": 125,
+   "accumExp": 193750
+  },
+  {
+   "level": 126,
+   "accumExp": 196875
+  },
+  {
+   "level": 127,
+   "accumExp": 200025
+  },
+  {
+   "level": 128,
+   "accumExp": 203200
+  },
+  {
+   "level": 129,
+   "accumExp": 206400
+  },
+  {
+   "level": 130,
+   "accumExp": 209625
+  },
+  {
+   "level": 131,
+   "accumExp": 212875
+  },
+  {
+   "level": 132,
+   "accumExp": 216150
+  },
+  {
+   "level": 133,
+   "accumExp": 219450
+  },
+  {
+   "level": 134,
+   "accumExp": 222775
+  },
+  {
+   "level": 135,
+   "accumExp": 226125
+  },
+  {
+   "level": 136,
+   "accumExp": 229500
+  },
+  {
+   "level": 137,
+   "accumExp": 232900
+  },
+  {
+   "level": 138,
+   "accumExp": 236325
+  },
+  {
+   "level": 139,
+   "accumExp": 239775
+  },
+  {
+   "level": 140,
+   "accumExp": 243250
+  },
+  {
+   "level": 141,
+   "accumExp": 246750
+  },
+  {
+   "level": 142,
+   "accumExp": 250275
+  },
+  {
+   "level": 143,
+   "accumExp": 253825
+  },
+  {
+   "level": 144,
+   "accumExp": 257400
+  },
+  {
+   "level": 145,
+   "accumExp": 261000
+  },
+  {
+   "level": 146,
+   "accumExp": 264625
+  },
+  {
+   "level": 147,
+   "accumExp": 268275
+  },
+  {
+   "level": 148,
+   "accumExp": 271950
+  },
+  {
+   "level": 149,
+   "accumExp": 275650
+  },
+  {
+   "level": 150,
+   "accumExp": 279375
+  },
+  {
+   "level": 151,
+   "accumExp": 283125
+  },
+  {
+   "level": 152,
+   "accumExp": 286900
+  },
+  {
+   "level": 153,
+   "accumExp": 290700
+  },
+  {
+   "level": 154,
+   "accumExp": 294525
+  },
+  {
+   "level": 155,
+   "accumExp": 298375
+  },
+  {
+   "level": 156,
+   "accumExp": 302250
+  },
+  {
+   "level": 157,
+   "accumExp": 306150
+  },
+  {
+   "level": 158,
+   "accumExp": 310075
+  },
+  {
+   "level": 159,
+   "accumExp": 314025
+  },
+  {
+   "level": 160,
+   "accumExp": 318000
+  },
+  {
+   "level": 161,
+   "accumExp": 322000
+  },
+  {
+   "level": 162,
+   "accumExp": 326025
+  },
+  {
+   "level": 163,
+   "accumExp": 330075
+  },
+  {
+   "level": 164,
+   "accumExp": 334150
+  },
+  {
+   "level": 165,
+   "accumExp": 338250
+  },
+  {
+   "level": 166,
+   "accumExp": 342375
+  },
+  {
+   "level": 167,
+   "accumExp": 346525
+  },
+  {
+   "level": 168,
+   "accumExp": 350700
+  },
+  {
+   "level": 169,
+   "accumExp": 354900
+  },
+  {
+   "level": 170,
+   "accumExp": 359125
+  },
+  {
+   "level": 171,
+   "accumExp": 363375
+  },
+  {
+   "level": 172,
+   "accumExp": 367650
+  },
+  {
+   "level": 173,
+   "accumExp": 371950
+  },
+  {
+   "level": 174,
+   "accumExp": 376275
+  },
+  {
+   "level": 175,
+   "accumExp": 380625
+  },
+  {
+   "level": 176,
+   "accumExp": 385000
+  },
+  {
+   "level": 177,
+   "accumExp": 389400
+  },
+  {
+   "level": 178,
+   "accumExp": 393825
+  },
+  {
+   "level": 179,
+   "accumExp": 398275
+  },
+  {
+   "level": 180,
+   "accumExp": 402750
+  },
+  {
+   "level": 181,
+   "accumExp": 407250
+  },
+  {
+   "level": 182,
+   "accumExp": 411775
+  },
+  {
+   "level": 183,
+   "accumExp": 416325
+  },
+  {
+   "level": 184,
+   "accumExp": 420900
+  },
+  {
+   "level": 185,
+   "accumExp": 425500
+  },
+  {
+   "level": 186,
+   "accumExp": 430125
+  },
+  {
+   "level": 187,
+   "accumExp": 434775
+  },
+  {
+   "level": 188,
+   "accumExp": 439450
+  },
+  {
+   "level": 189,
+   "accumExp": 444150
+  },
+  {
+   "level": 190,
+   "accumExp": 448875
+  },
+  {
+   "level": 191,
+   "accumExp": 453625
+  },
+  {
+   "level": 192,
+   "accumExp": 458400
+  },
+  {
+   "level": 193,
+   "accumExp": 463200
+  },
+  {
+   "level": 194,
+   "accumExp": 468025
+  },
+  {
+   "level": 195,
+   "accumExp": 472875
+  },
+  {
+   "level": 196,
+   "accumExp": 477750
+  },
+  {
+   "level": 197,
+   "accumExp": 482650
+  },
+  {
+   "level": 198,
+   "accumExp": 487575
+  },
+  {
+   "level": 199,
+   "accumExp": 492525
+  },
+  {
+   "level": 200,
+   "accumExp": 497500
+  },
+  {
+   "level": 201,
+   "accumExp": 502500
+  },
+  {
+   "level": 202,
+   "accumExp": 507525
+  },
+  {
+   "level": 203,
+   "accumExp": 512575
+  },
+  {
+   "level": 204,
+   "accumExp": 517650
+  },
+  {
+   "level": 205,
+   "accumExp": 522750
+  },
+  {
+   "level": 206,
+   "accumExp": 527875
+  },
+  {
+   "level": 207,
+   "accumExp": 533025
+  },
+  {
+   "level": 208,
+   "accumExp": 538200
+  },
+  {
+   "level": 209,
+   "accumExp": 543400
+  },
+  {
+   "level": 210,
+   "accumExp": 548625
+  },
+  {
+   "level": 211,
+   "accumExp": 553875
+  },
+  {
+   "level": 212,
+   "accumExp": 559150
+  },
+  {
+   "level": 213,
+   "accumExp": 564450
+  },
+  {
+   "level": 214,
+   "accumExp": 569775
+  },
+  {
+   "level": 215,
+   "accumExp": 575125
+  },
+  {
+   "level": 216,
+   "accumExp": 580500
+  },
+  {
+   "level": 217,
+   "accumExp": 585900
+  },
+  {
+   "level": 218,
+   "accumExp": 591325
+  },
+  {
+   "level": 219,
+   "accumExp": 596775
+  },
+  {
+   "level": 220,
+   "accumExp": 602250
+  },
+  {
+   "level": 221,
+   "accumExp": 607750
+  },
+  {
+   "level": 222,
+   "accumExp": 613275
+  },
+  {
+   "level": 223,
+   "accumExp": 618825
+  },
+  {
+   "level": 224,
+   "accumExp": 624400
+  },
+  {
+   "level": 225,
+   "accumExp": 630000
+  },
+  {
+   "level": 226,
+   "accumExp": 635625
+  },
+  {
+   "level": 227,
+   "accumExp": 641275
+  },
+  {
+   "level": 228,
+   "accumExp": 646950
+  },
+  {
+   "level": 229,
+   "accumExp": 652650
+  },
+  {
+   "level": 230,
+   "accumExp": 658375
+  },
+  {
+   "level": 231,
+   "accumExp": 664125
+  },
+  {
+   "level": 232,
+   "accumExp": 669900
+  },
+  {
+   "level": 233,
+   "accumExp": 675700
+  },
+  {
+   "level": 234,
+   "accumExp": 681525
+  },
+  {
+   "level": 235,
+   "accumExp": 687375
+  },
+  {
+   "level": 236,
+   "accumExp": 693250
+  },
+  {
+   "level": 237,
+   "accumExp": 699150
+  },
+  {
+   "level": 238,
+   "accumExp": 705075
+  },
+  {
+   "level": 239,
+   "accumExp": 711025
+  },
+  {
+   "level": 240,
+   "accumExp": 717000
+  },
+  {
+   "level": 241,
+   "accumExp": 723000
+  },
+  {
+   "level": 242,
+   "accumExp": 729025
+  },
+  {
+   "level": 243,
+   "accumExp": 735075
+  },
+  {
+   "level": 244,
+   "accumExp": 741150
+  },
+  {
+   "level": 245,
+   "accumExp": 747250
+  },
+  {
+   "level": 246,
+   "accumExp": 753375
+  },
+  {
+   "level": 247,
+   "accumExp": 759525
+  },
+  {
+   "level": 248,
+   "accumExp": 765700
+  },
+  {
+   "level": 249,
+   "accumExp": 771900
+  },
+  {
+   "level": 250,
+   "accumExp": 778125
+  },
+  {
+   "level": 251,
+   "accumExp": 784375
+  },
+  {
+   "level": 252,
+   "accumExp": 790650
+  },
+  {
+   "level": 253,
+   "accumExp": 796950
+  },
+  {
+   "level": 254,
+   "accumExp": 803275
+  },
+  {
+   "level": 255,
+   "accumExp": 809625
+  },
+  {
+   "level": 256,
+   "accumExp": 816000
+  },
+  {
+   "level": 257,
+   "accumExp": 822400
+  },
+  {
+   "level": 258,
+   "accumExp": 828825
+  },
+  {
+   "level": 259,
+   "accumExp": 835275
+  },
+  {
+   "level": 260,
+   "accumExp": 841750
+  },
+  {
+   "level": 261,
+   "accumExp": 848250
+  },
+  {
+   "level": 262,
+   "accumExp": 854775
+  },
+  {
+   "level": 263,
+   "accumExp": 861325
+  },
+  {
+   "level": 264,
+   "accumExp": 867900
+  },
+  {
+   "level": 265,
+   "accumExp": 874500
+  },
+  {
+   "level": 266,
+   "accumExp": 881125
+  },
+  {
+   "level": 267,
+   "accumExp": 887775
+  },
+  {
+   "level": 268,
+   "accumExp": 894450
+  },
+  {
+   "level": 269,
+   "accumExp": 901150
+  },
+  {
+   "level": 270,
+   "accumExp": 907875
+  },
+  {
+   "level": 271,
+   "accumExp": 914625
+  },
+  {
+   "level": 272,
+   "accumExp": 921400
+  },
+  {
+   "level": 273,
+   "accumExp": 928200
+  },
+  {
+   "level": 274,
+   "accumExp": 935025
+  },
+  {
+   "level": 275,
+   "accumExp": 941875
+  },
+  {
+   "level": 276,
+   "accumExp": 948750
+  },
+  {
+   "level": 277,
+   "accumExp": 955650
+  },
+  {
+   "level": 278,
+   "accumExp": 962575
+  },
+  {
+   "level": 279,
+   "accumExp": 969525
+  },
+  {
+   "level": 280,
+   "accumExp": 976500
+  },
+  {
+   "level": 281,
+   "accumExp": 983500
+  },
+  {
+   "level": 282,
+   "accumExp": 990525
+  },
+  {
+   "level": 283,
+   "accumExp": 997575
+  },
+  {
+   "level": 284,
+   "accumExp": 1004650
+  },
+  {
+   "level": 285,
+   "accumExp": 1011750
+  },
+  {
+   "level": 286,
+   "accumExp": 1018875
+  },
+  {
+   "level": 287,
+   "accumExp": 1026025
+  },
+  {
+   "level": 288,
+   "accumExp": 1033200
+  },
+  {
+   "level": 289,
+   "accumExp": 1040400
+  },
+  {
+   "level": 290,
+   "accumExp": 1047625
+  },
+  {
+   "level": 291,
+   "accumExp": 1054875
+  },
+  {
+   "level": 292,
+   "accumExp": 1062150
+  },
+  {
+   "level": 293,
+   "accumExp": 1069450
+  },
+  {
+   "level": 294,
+   "accumExp": 1076775
+  },
+  {
+   "level": 295,
+   "accumExp": 1084125
+  },
+  {
+   "level": 296,
+   "accumExp": 1091500
+  },
+  {
+   "level": 297,
+   "accumExp": 1098900
+  },
+  {
+   "level": 298,
+   "accumExp": 1106325
+  },
+  {
+   "level": 299,
+   "accumExp": 1113775
+  },
+  {
+   "level": 300,
+   "accumExp": 1121250
+  },
+  {
+   "level": 301,
+   "accumExp": 1128750
+  },
+  {
+   "level": 302,
+   "accumExp": 1136275
+  },
+  {
+   "level": 303,
+   "accumExp": 1143825
+  },
+  {
+   "level": 304,
+   "accumExp": 1151400
+  },
+  {
+   "level": 305,
+   "accumExp": 1159000
+  },
+  {
+   "level": 306,
+   "accumExp": 1166625
+  },
+  {
+   "level": 307,
+   "accumExp": 1174275
+  },
+  {
+   "level": 308,
+   "accumExp": 1181950
+  },
+  {
+   "level": 309,
+   "accumExp": 1189650
+  },
+  {
+   "level": 310,
+   "accumExp": 1197375
+  },
+  {
+   "level": 311,
+   "accumExp": 1205125
+  },
+  {
+   "level": 312,
+   "accumExp": 1212900
+  },
+  {
+   "level": 313,
+   "accumExp": 1220700
+  },
+  {
+   "level": 314,
+   "accumExp": 1228525
+  },
+  {
+   "level": 315,
+   "accumExp": 1236375
+  },
+  {
+   "level": 316,
+   "accumExp": 1244250
+  },
+  {
+   "level": 317,
+   "accumExp": 1252150
+  },
+  {
+   "level": 318,
+   "accumExp": 1260075
+  },
+  {
+   "level": 319,
+   "accumExp": 1268025
+  },
+  {
+   "level": 320,
+   "accumExp": 1276000
+  },
+  {
+   "level": 321,
+   "accumExp": 1284000
+  },
+  {
+   "level": 322,
+   "accumExp": 1292025
+  },
+  {
+   "level": 323,
+   "accumExp": 1300075
+  },
+  {
+   "level": 324,
+   "accumExp": 1308150
+  },
+  {
+   "level": 325,
+   "accumExp": 1316250
+  },
+  {
+   "level": 326,
+   "accumExp": 1324375
+  },
+  {
+   "level": 327,
+   "accumExp": 1332525
+  },
+  {
+   "level": 328,
+   "accumExp": 1340700
+  },
+  {
+   "level": 329,
+   "accumExp": 1348900
+  },
+  {
+   "level": 330,
+   "accumExp": 1357125
+  },
+  {
+   "level": 331,
+   "accumExp": 1365375
+  },
+  {
+   "level": 332,
+   "accumExp": 1373650
+  },
+  {
+   "level": 333,
+   "accumExp": 1381950
+  },
+  {
+   "level": 334,
+   "accumExp": 1390275
+  },
+  {
+   "level": 335,
+   "accumExp": 1398625
+  },
+  {
+   "level": 336,
+   "accumExp": 1407000
+  },
+  {
+   "level": 337,
+   "accumExp": 1415400
+  },
+  {
+   "level": 338,
+   "accumExp": 1423825
+  },
+  {
+   "level": 339,
+   "accumExp": 1432275
+  },
+  {
+   "level": 340,
+   "accumExp": 1440750
+  },
+  {
+   "level": 341,
+   "accumExp": 1449250
+  },
+  {
+   "level": 342,
+   "accumExp": 1457775
+  },
+  {
+   "level": 343,
+   "accumExp": 1466325
+  },
+  {
+   "level": 344,
+   "accumExp": 1474900
+  },
+  {
+   "level": 345,
+   "accumExp": 1483500
+  },
+  {
+   "level": 346,
+   "accumExp": 1492125
+  },
+  {
+   "level": 347,
+   "accumExp": 1500775
+  },
+  {
+   "level": 348,
+   "accumExp": 1509450
+  },
+  {
+   "level": 349,
+   "accumExp": 1518150
+  },
+  {
+   "level": 350,
+   "accumExp": 1526875
+  },
+  {
+   "level": 351,
+   "accumExp": 1535625
+  },
+  {
+   "level": 352,
+   "accumExp": 1544400
+  },
+  {
+   "level": 353,
+   "accumExp": 1553200
+  },
+  {
+   "level": 354,
+   "accumExp": 1562025
+  },
+  {
+   "level": 355,
+   "accumExp": 1570875
+  },
+  {
+   "level": 356,
+   "accumExp": 1579750
+  },
+  {
+   "level": 357,
+   "accumExp": 1588650
+  },
+  {
+   "level": 358,
+   "accumExp": 1597575
+  },
+  {
+   "level": 359,
+   "accumExp": 1606525
+  },
+  {
+   "level": 360,
+   "accumExp": 1615500
+  },
+  {
+   "level": 361,
+   "accumExp": 1624500
+  },
+  {
+   "level": 362,
+   "accumExp": 1633525
+  },
+  {
+   "level": 363,
+   "accumExp": 1642575
+  },
+  {
+   "level": 364,
+   "accumExp": 1651650
+  },
+  {
+   "level": 365,
+   "accumExp": 1660750
+  },
+  {
+   "level": 366,
+   "accumExp": 1669875
+  },
+  {
+   "level": 367,
+   "accumExp": 1679025
+  },
+  {
+   "level": 368,
+   "accumExp": 1688200
+  },
+  {
+   "level": 369,
+   "accumExp": 1697400
+  },
+  {
+   "level": 370,
+   "accumExp": 1706625
+  },
+  {
+   "level": 371,
+   "accumExp": 1715875
+  },
+  {
+   "level": 372,
+   "accumExp": 1725150
+  },
+  {
+   "level": 373,
+   "accumExp": 1734450
+  },
+  {
+   "level": 374,
+   "accumExp": 1743775
+  },
+  {
+   "level": 375,
+   "accumExp": 1753125
+  },
+  {
+   "level": 376,
+   "accumExp": 1762500
+  },
+  {
+   "level": 377,
+   "accumExp": 1771900
+  },
+  {
+   "level": 378,
+   "accumExp": 1781325
+  },
+  {
+   "level": 379,
+   "accumExp": 1790775
+  },
+  {
+   "level": 380,
+   "accumExp": 1800250
+  },
+  {
+   "level": 381,
+   "accumExp": 1809750
+  },
+  {
+   "level": 382,
+   "accumExp": 1819275
+  },
+  {
+   "level": 383,
+   "accumExp": 1828825
+  },
+  {
+   "level": 384,
+   "accumExp": 1838400
+  },
+  {
+   "level": 385,
+   "accumExp": 1848000
+  },
+  {
+   "level": 386,
+   "accumExp": 1857625
+  },
+  {
+   "level": 387,
+   "accumExp": 1867275
+  },
+  {
+   "level": 388,
+   "accumExp": 1876950
+  },
+  {
+   "level": 389,
+   "accumExp": 1886650
+  },
+  {
+   "level": 390,
+   "accumExp": 1896375
+  },
+  {
+   "level": 391,
+   "accumExp": 1906125
+  },
+  {
+   "level": 392,
+   "accumExp": 1915900
+  },
+  {
+   "level": 393,
+   "accumExp": 1925700
+  },
+  {
+   "level": 394,
+   "accumExp": 1935525
+  },
+  {
+   "level": 395,
+   "accumExp": 1945375
+  },
+  {
+   "level": 396,
+   "accumExp": 1955250
+  },
+  {
+   "level": 397,
+   "accumExp": 1965150
+  },
+  {
+   "level": 398,
+   "accumExp": 1975075
+  },
+  {
+   "level": 399,
+   "accumExp": 1985025
+  },
+  {
+   "level": 400,
+   "accumExp": 1995000
+  },
+  {
+   "level": 401,
+   "accumExp": 2005000
+  },
+  {
+   "level": 402,
+   "accumExp": 2015025
+  },
+  {
+   "level": 403,
+   "accumExp": 2025075
+  },
+  {
+   "level": 404,
+   "accumExp": 2035150
+  },
+  {
+   "level": 405,
+   "accumExp": 2045250
+  },
+  {
+   "level": 406,
+   "accumExp": 2055375
+  },
+  {
+   "level": 407,
+   "accumExp": 2065525
+  },
+  {
+   "level": 408,
+   "accumExp": 2075700
+  },
+  {
+   "level": 409,
+   "accumExp": 2085900
+  },
+  {
+   "level": 410,
+   "accumExp": 2096125
+  },
+  {
+   "level": 411,
+   "accumExp": 2106375
+  },
+  {
+   "level": 412,
+   "accumExp": 2116650
+  },
+  {
+   "level": 413,
+   "accumExp": 2126950
+  },
+  {
+   "level": 414,
+   "accumExp": 2137275
+  },
+  {
+   "level": 415,
+   "accumExp": 2147625
+  },
+  {
+   "level": 416,
+   "accumExp": 2158000
+  },
+  {
+   "level": 417,
+   "accumExp": 2168400
+  },
+  {
+   "level": 418,
+   "accumExp": 2178825
+  },
+  {
+   "level": 419,
+   "accumExp": 2189275
+  },
+  {
+   "level": 420,
+   "accumExp": 2199750
+  },
+  {
+   "level": 421,
+   "accumExp": 2210250
+  },
+  {
+   "level": 422,
+   "accumExp": 2220775
+  },
+  {
+   "level": 423,
+   "accumExp": 2231325
+  },
+  {
+   "level": 424,
+   "accumExp": 2241900
+  },
+  {
+   "level": 425,
+   "accumExp": 2252500
+  },
+  {
+   "level": 426,
+   "accumExp": 2263125
+  },
+  {
+   "level": 427,
+   "accumExp": 2273775
+  },
+  {
+   "level": 428,
+   "accumExp": 2284450
+  },
+  {
+   "level": 429,
+   "accumExp": 2295150
+  },
+  {
+   "level": 430,
+   "accumExp": 2305875
+  },
+  {
+   "level": 431,
+   "accumExp": 2316625
+  },
+  {
+   "level": 432,
+   "accumExp": 2327400
+  },
+  {
+   "level": 433,
+   "accumExp": 2338200
+  },
+  {
+   "level": 434,
+   "accumExp": 2349025
+  },
+  {
+   "level": 435,
+   "accumExp": 2359875
+  },
+  {
+   "level": 436,
+   "accumExp": 2370750
+  },
+  {
+   "level": 437,
+   "accumExp": 2381650
+  },
+  {
+   "level": 438,
+   "accumExp": 2392575
+  },
+  {
+   "level": 439,
+   "accumExp": 2403525
+  },
+  {
+   "level": 440,
+   "accumExp": 2414500
+  },
+  {
+   "level": 441,
+   "accumExp": 2425500
+  },
+  {
+   "level": 442,
+   "accumExp": 2436525
+  },
+  {
+   "level": 443,
+   "accumExp": 2447575
+  },
+  {
+   "level": 444,
+   "accumExp": 2458650
+  },
+  {
+   "level": 445,
+   "accumExp": 2469750
+  },
+  {
+   "level": 446,
+   "accumExp": 2480875
+  },
+  {
+   "level": 447,
+   "accumExp": 2492025
+  },
+  {
+   "level": 448,
+   "accumExp": 2503200
+  },
+  {
+   "level": 449,
+   "accumExp": 2514400
+  },
+  {
+   "level": 450,
+   "accumExp": 2525625
+  },
+  {
+   "level": 451,
+   "accumExp": 2536875
+  },
+  {
+   "level": 452,
+   "accumExp": 2548150
+  },
+  {
+   "level": 453,
+   "accumExp": 2559450
+  },
+  {
+   "level": 454,
+   "accumExp": 2570775
+  },
+  {
+   "level": 455,
+   "accumExp": 2582125
+  },
+  {
+   "level": 456,
+   "accumExp": 2593500
+  },
+  {
+   "level": 457,
+   "accumExp": 2604900
+  },
+  {
+   "level": 458,
+   "accumExp": 2616325
+  },
+  {
+   "level": 459,
+   "accumExp": 2627775
+  },
+  {
+   "level": 460,
+   "accumExp": 2639250
+  },
+  {
+   "level": 461,
+   "accumExp": 2650750
+  },
+  {
+   "level": 462,
+   "accumExp": 2662275
+  },
+  {
+   "level": 463,
+   "accumExp": 2673825
+  },
+  {
+   "level": 464,
+   "accumExp": 2685400
+  },
+  {
+   "level": 465,
+   "accumExp": 2697000
+  },
+  {
+   "level": 466,
+   "accumExp": 2708625
+  },
+  {
+   "level": 467,
+   "accumExp": 2720275
+  },
+  {
+   "level": 468,
+   "accumExp": 2731950
+  },
+  {
+   "level": 469,
+   "accumExp": 2743650
+  },
+  {
+   "level": 470,
+   "accumExp": 2755375
+  },
+  {
+   "level": 471,
+   "accumExp": 2767125
+  },
+  {
+   "level": 472,
+   "accumExp": 2778900
+  },
+  {
+   "level": 473,
+   "accumExp": 2790700
+  },
+  {
+   "level": 474,
+   "accumExp": 2802525
+  },
+  {
+   "level": 475,
+   "accumExp": 2814375
+  },
+  {
+   "level": 476,
+   "accumExp": 2826250
+  },
+  {
+   "level": 477,
+   "accumExp": 2838150
+  },
+  {
+   "level": 478,
+   "accumExp": 2850075
+  },
+  {
+   "level": 479,
+   "accumExp": 2862025
+  },
+  {
+   "level": 480,
+   "accumExp": 2874000
+  },
+  {
+   "level": 481,
+   "accumExp": 2886000
+  },
+  {
+   "level": 482,
+   "accumExp": 2898025
+  },
+  {
+   "level": 483,
+   "accumExp": 2910075
+  },
+  {
+   "level": 484,
+   "accumExp": 2922150
+  },
+  {
+   "level": 485,
+   "accumExp": 2934250
+  },
+  {
+   "level": 486,
+   "accumExp": 2946375
+  },
+  {
+   "level": 487,
+   "accumExp": 2958525
+  },
+  {
+   "level": 488,
+   "accumExp": 2970700
+  },
+  {
+   "level": 489,
+   "accumExp": 2982900
+  },
+  {
+   "level": 490,
+   "accumExp": 2995125
+  },
+  {
+   "level": 491,
+   "accumExp": 3007375
+  },
+  {
+   "level": 492,
+   "accumExp": 3019650
+  },
+  {
+   "level": 493,
+   "accumExp": 3031950
+  },
+  {
+   "level": 494,
+   "accumExp": 3044275
+  },
+  {
+   "level": 495,
+   "accumExp": 3056625
+  },
+  {
+   "level": 496,
+   "accumExp": 3069000
+  },
+  {
+   "level": 497,
+   "accumExp": 3081400
+  },
+  {
+   "level": 498,
+   "accumExp": 3093825
+  },
+  {
+   "level": 499,
+   "accumExp": 3106275
+  },
+  {
+   "level": 500,
+   "accumExp": 3118750
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "source": "本地设计值（客户端 pak 里没有“每局给多少经验/金币”的表，这部分原本在 Nexon 服务端）",
+  "expPerRace": 30,
+  "expRecordBonus": 20,
+  "lucciPerRace": 100,
+  "lucciRecordBonus": 50,
+  "lucciStart": 50000
+}

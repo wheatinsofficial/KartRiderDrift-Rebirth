@@ -1,0 +1,305 @@
+{
+ "source": "KartDrift pak: KtLevelSetDef / KtClientLevelUpRewardSetDef / KtStockCommonDef",
+ "milestones": [
+  {
+   "level": 2,
+   "stockId": "st_LevelUp_reawrd1",
+   "items": [
+    {
+     "itemId": "RC:100010000002",
+     "count": 10
+    },
+    {
+     "itemId": "emoticon:801000349",
+     "count": 1
+    },
+    {
+     "itemId": "emoticon:801000350",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "level": 5,
+   "stockId": "st_LevelUp_reawrd2",
+   "items": [
+    {
+     "itemId": "Kart:401000009",
+     "count": 1
+    },
+    {
+     "itemId": "Cash:503000001",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "level": 10,
+   "stockId": "st_LevelUp_reawrd3",
+   "items": [
+    {
+     "itemId": "Costume:213000004",
+     "count": 1
+    },
+    {
+     "itemId": "emoticon:801000353",
+     "count": 1
+    },
+    {
+     "itemId": "emoticon:801000354",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "level": 15,
+   "stockId": "st_LevelUp_reawrd4",
+   "items": [
+    {
+     "itemId": "Kart:407000007",
+     "count": 1
+    },
+    {
+     "itemId": "emoticon:801000351",
+     "count": 1
+    },
+    {
+     "itemId": "emoticon:801000352",
+     "count": 1
+    },
+    {
+     "itemId": "emoticon:801000363",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "level": 20,
+   "stockId": "st_LevelUp_reawrd5",
+   "items": [
+    {
+     "itemId": "Kart:408000123",
+     "count": 1
+    },
+    {
+     "itemId": "emoticon:801000364",
+     "count": 1
+    },
+    {
+     "itemId": "emoticon:801000365",
+     "count": 1
+    },
+    {
+     "itemId": "emoticon:801000366",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "level": 25,
+   "stockId": "st_LevelUp_reawrd6",
+   "items": [
+    {
+     "itemId": "RC:100010000003",
+     "count": 30
+    },
+    {
+     "itemId": "emoticon:801000357",
+     "count": 1
+    },
+    {
+     "itemId": "emoticon:801000358",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "level": 30,
+   "stockId": "st_LevelUp_reawrd7",
+   "items": [
+    {
+     "itemId": "Costume:221000007",
+     "count": 1
+    },
+    {
+     "itemId": "Cash:503000001",
+     "count": 2000
+    }
+   ]
+  },
+  {
+   "level": 40,
+   "stockId": "st_LevelUp_reawrd8",
+   "items": [
+    {
+     "itemId": "emoticon:801000359",
+     "count": 1
+    },
+    {
+     "itemId": "emoticon:801000360",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "level": 50,
+   "stockId": "st_LevelUp_reawrd9",
+   "items": [
+    {
+     "itemId": "Stat:602000023",
+     "count": 1
+    },
+    {
+     "itemId": "emoticon:801000361",
+     "count": 1
+    },
+    {
+     "itemId": "emoticon:801000362",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "level": 60,
+   "stockId": "st_LevelUp_reawrd10",
+   "items": [
+    {
+     "itemId": "emoticon:801000356",
+     "count": 1
+    },
+    {
+     "itemId": "emoticon:801000355",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "level": 70,
+   "stockId": "st_LevelUp_reawrd11",
+   "items": [
+    {
+     "itemId": "RC:100010000004",
+     "count": 50
+    },
+    {
+     "itemId": "Cash:503000001",
+     "count": 2500
+    }
+   ]
+  },
+  {
+   "level": 80,
+   "stockId": "st_Stat:602000024",
+   "items": [
+    {
+     "itemId": "Stat:602000024",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "level": 90,
+   "stockId": "st_LevelUp_reawrd12",
+   "items": [
+    {
+     "itemId": "Kart:408000281",
+     "count": 1
+    },
+    {
+     "itemId": "Cash:503000001",
+     "count": 3000
+    }
+   ]
+  },
+  {
+   "level": 100,
+   "stockId": "st_Cash:502000009_500",
+   "items": [
+    {
+     "itemId": "Cash:502000009",
+     "count": 500
+    }
+   ]
+  },
+  {
+   "level": 150,
+   "stockId": "st_Cash:502000009_500",
+   "items": [
+    {
+     "itemId": "Cash:502000009",
+     "count": 500
+    }
+   ]
+  },
+  {
+   "level": 200,
+   "stockId": "st_Cash:502000009_500",
+   "items": [
+    {
+     "itemId": "Cash:502000009",
+     "count": 500
+    }
+   ]
+  },
+  {
+   "level": 250,
+   "stockId": "st_Cash:502000009_500",
+   "items": [
+    {
+     "itemId": "Cash:502000009",
+     "count": 500
+    }
+   ]
+  },
+  {
+   "level": 300,
+   "stockId": "st_Cash:502000009_500",
+   "items": [
+    {
+     "itemId": "Cash:502000009",
+     "count": 500
+    }
+   ]
+  },
+  {
+   "level": 350,
+   "stockId": "st_Cash:502000009_1000",
+   "items": [
+    {
+     "itemId": "Cash:502000009",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "level": 400,
+   "stockId": "st_Cash:502000009_1000",
+   "items": [
+    {
+     "itemId": "Cash:502000009",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "level": 450,
+   "stockId": "st_Cash:502000009_1000",
+   "items": [
+    {
+     "itemId": "Cash:502000009",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "level": 500,
+   "stockId": "st_Cash:502000009_1000",
+   "items": [
+    {
+     "itemId": "Cash:502000009",
+     "count": 1000
+    }
+   ]
+  }
+ ]
+}
