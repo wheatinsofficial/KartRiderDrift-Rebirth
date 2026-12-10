@@ -1,0 +1,33 @@
+# 运行与构建产物，不入库
+run/
+dist/
+data/
+logs/
+profile/
+work/
+build/LocalData.zip
+
+# 日志、崩溃与临时输出
+*.log
+crash.log
+launch*.out
+launch*.err
+*.locked-*
+
+# 研究阶段的原始资料与工具链，不入库
+_ref/
+_bak/
+_study/
+toolchain/
+research/*.bmp
+research/*.txt
+tools/*.bmp
+tools/*.txt
+
+# 编辑器
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
